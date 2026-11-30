@@ -1,79 +1,140 @@
 <!doctype html>
 <html lang="pt-PT">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="LISIS — limpeza profissional de sofás, colchões, cadeiras, tapetes e interiores automóveis ao domicílio em Lousada e arredores.">
-<meta name="theme-color" content="#f7d0d0"><title>LISIS | Limpeza de Estofos ao Domicílio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LISIS — Limpeza e higienização profissional de sofás, colchões, cadeiras, tapetes e interiores automóveis ao domicílio em Lousada, Penafiel, Paredes e Vale do Sousa.">
+<meta name="theme-color" content="#f7d0d0">
+<title>LISIS | Limpeza de Estofos ao Domicílio em Lousada, Penafiel e Paredes</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "LISIS — Limpeza de Estofos",
+  "description": "Limpeza e higienização profissional de sofás, colchões, tapetes e interiores automóveis ao domicílio no Vale do Sousa.",
+  "telephone": "+351927304055",
+  "email": "lisis.estofados@gmail.com",
+  "sameAs": [
+    "https://www.instagram.com/lisis.estofados/"
+  ],
+  "areaServed": [
+    {"@type": "City", "name": "Lousada"},
+    {"@type": "City", "name": "Penafiel"},
+    {"@type": "City", "name": "Paredes"},
+    {"@type": "City", "name": "Paços de Ferreira"}
+  ]
+}
+</script>
 <style>
-:root{--rose:#a7475e;--dark:#84364a;--pink:#f7d0d0;--pale:#fff3f0;--ink:#292324;--muted:#71686a;--bg:#fffaf7;--line:#eadcda}
+:root{--rose:#a7475e;--dark:#84364a;--pink:#f7d0d0;--pale:#fff3f0;--ink:#292324;--muted:#685f61;--bg:#fffaf7;--line:#eadcda}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
-.top{background:var(--pink);text-align:center;padding:7px 12px;color:#5b343d;font-size:.88rem}
-header{position:sticky;top:0;z-index:5;background:#fffaf7ed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{width:94px;height:64px;object-fit:contain}.navlinks{display:flex;gap:22px;font-size:.92rem;color:#51494a}
-.btn{display:inline-block;background:var(--rose);color:white;padding:12px 20px;border-radius:999px;font-weight:750;border:0;cursor:pointer}.btn:hover{background:var(--dark)}
-.hero{padding:62px 0;background:linear-gradient(115deg,#fbe0dd,#fff4ef 58%,#f7d0d0)}.heroGrid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+.top{background:var(--pink);text-align:center;padding:8px 12px;color:#5b343d;font-size:.86rem;font-weight:600}
+header{position:sticky;top:0;z-index:5;background:#fffaf7f2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{width:94px;height:64px;object-fit:contain}.navlinks{display:flex;gap:22px;font-size:.92rem;color:#51494a;font-weight:500}.navlinks a:hover{color:var(--rose)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--rose);color:white;padding:13px 22px;border-radius:999px;font-weight:750;border:0;cursor:pointer;transition:background .2s,transform .15s}.btn:hover{background:var(--dark);transform:translateY(-1px)}
+.btn-outline{background:white;color:var(--dark);border:1.5px solid var(--rose)}.btn-outline:hover{background:var(--pale)}
+.hero{padding:58px 0 64px;background:linear-gradient(115deg,#fbe0dd,#fff4ef 58%,#f7d0d0)}.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
 .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--dark)}
-h1{font-size:clamp(2.5rem,5vw,4.3rem);line-height:1.04;letter-spacing:-.05em;margin:14px 0}h1 em{font-style:normal;color:var(--rose)}
-.lead{font-size:1.1rem;color:#5f5557;margin:0 0 24px}.heroImg{width:100%;height:420px;object-fit:cover;border-radius:28px 28px 76px 28px;box-shadow:0 20px 55px #733d3d24}
-section{padding:72px 0}.head{text-align:center;max-width:670px;margin:0 auto 34px}.head h2{font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.1;margin:8px 0}.head p{color:var(--muted);margin:0}
-.cards,.steps,.gallery,.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card,.step,.review{background:white;border:1px solid var(--line);border-radius:18px;padding:22px}.card h3,.step h3{margin:0 0 6px}.card p,.step p{margin:0;color:var(--muted);font-size:.94rem}
-.process,.opinions{background:#fff1ee}.step b{color:var(--rose);font-size:.82rem;letter-spacing:.1em}
-.gallery figure{margin:0;background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden}.gallery img{display:block;width:100%;height:270px;object-fit:cover}.gallery figcaption{padding:12px 14px;font-weight:700;font-size:.92rem}
-.review{padding:24px}.review blockquote{margin:10px 0 14px}.review small{color:var(--muted)}.quote{font-size:2rem;color:var(--rose);line-height:1}
-.cta{background:var(--dark);color:white;text-align:center;padding:46px 24px;border-radius:26px}.cta h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:10px 0}.cta p{color:#f5dfe3}.cta .btn{background:white;color:var(--dark)}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:38px}.contact h2{font-size:2.5rem;line-height:1.1;margin:8px 0}.contact p{color:var(--muted)}
-form{background:white;border:1px solid var(--line);border-radius:20px;padding:24px}label{display:block;font-weight:700;margin:12px 0 5px;font-size:.9rem}input,select,textarea{width:100%;padding:12px;border:1px solid #dfd3d2;border-radius:11px;font:inherit;background:#fffdfc}textarea{min-height:90px}.note{font-size:.8rem;color:var(--muted)}
-footer{padding:26px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.87rem}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.float{position:fixed;right:18px;bottom:18px;background:#188b55;color:white;border-radius:999px;padding:13px 17px;font-weight:800;z-index:10}
-@media(max-width:760px){.navlinks{display:none}.heroGrid,.contact{grid-template-columns:1fr}.hero{padding:42px 0}.heroImg{height:320px}.cards,.steps,.reviews{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}section{padding:55px 0}}
-@media(max-width:480px){.gallery{grid-template-columns:1fr}.gallery img{height:250px}.logo{width:80px;height:58px}.heroImg{height:285px}}
+h1{font-size:clamp(2.35rem,4.8vw,4.1rem);line-height:1.05;letter-spacing:-.04em;margin:12px 0 16px}h1 em{font-style:normal;color:var(--rose)}
+.lead{font-size:1.08rem;color:#554c4e;margin:0 0 24px}.heroActions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.heroSub{margin-top:14px;font-size:.86rem;color:var(--muted)}
+.heroImg{width:100%;height:420px;object-fit:cover;border-radius:28px 28px 76px 28px;box-shadow:0 20px 55px #733d3d24}
+.trust{background:white;border-bottom:1px solid var(--line);padding:20px 0}.trustGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center;font-size:.88rem;color:#4a4143}.trustItem strong{display:block;color:var(--dark);font-size:.95rem}
+section{padding:70px 0}.head{text-align:center;max-width:670px;margin:0 auto 36px}.head h2{font-size:clamp(1.85rem,3.5vw,2.7rem);line-height:1.12;margin:8px 0 10px}.head p{color:var(--muted);margin:0}
+.cards,.steps,.gallery,.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card,.step,.review{background:white;border:1px solid var(--line);border-radius:18px;padding:24px}.card h3,.step h3{margin:0 0 8px;font-size:1.12rem}.card p,.step p{margin:0;color:var(--muted);font-size:.94rem}
+.process,.opinions{background:#fff1ee}.step b{color:var(--rose);font-size:.8rem;letter-spacing:.1em}
+.gallery figure{margin:0;background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 6px 20px #733d3d0a}.gallery img{display:block;width:100%;height:280px;object-fit:cover}.gallery figcaption{padding:14px 16px;font-size:.92rem}.gallery figcaption strong{display:block;color:var(--ink);margin-bottom:2px}.gallery figcaption span{color:var(--muted);font-size:.85rem}
+.review{padding:24px}.review blockquote{margin:8px 0 14px;font-style:italic;color:#3b3335}.review small{color:var(--muted);font-weight:600}.quote{font-size:2rem;color:var(--rose);line-height:1}
+.cta{background:var(--dark);color:white;text-align:center;padding:48px 24px;border-radius:26px}.cta h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.12;margin:10px 0}.cta p{color:#f5dfe3;max-width:560px;margin:0 auto 24px}.cta .btn{background:white;color:var(--dark)}.cta .btn:hover{background:#fff3f0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}.contact h2{font-size:2.3rem;line-height:1.12;margin:8px 0 14px}.contact p{color:var(--muted)}
+.contactList{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}.contactList li{background:white;border:1px solid var(--line);padding:12px 16px;border-radius:14px;font-size:.94rem}.contactList strong{color:var(--dark)}
+form{background:white;border:1px solid var(--line);border-radius:20px;padding:24px}form h3{margin:0 0 6px;font-size:1.15rem}label{display:block;font-weight:700;margin:12px 0 5px;font-size:.88rem}input,select,textarea{width:100%;padding:11px 12px;border:1px solid #dfd3d2;border-radius:11px;font:inherit;background:#fffdfc}textarea{min-height:82px}.note{font-size:.8rem;color:var(--muted);margin:10px 0 14px}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.87rem}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}.footLinks{display:flex;gap:16px;flex-wrap:wrap}.footLinks a:hover{color:var(--rose)}
+.float{position:fixed;right:18px;bottom:18px;background:#188b55;color:white;border-radius:999px;padding:13px 18px;font-weight:800;font-size:.92rem;z-index:10;box-shadow:0 10px 25px #188b5545;display:inline-flex;align-items:center;gap:6px}.float:hover{background:#137346}
+@media(max-width:860px){.trustGrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.navlinks{display:none}.heroGrid,.contact{grid-template-columns:1fr}.hero{padding:40px 0}.heroImg{height:320px}.cards,.steps,.reviews{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}section{padding:54px 0}}
+@media(max-width:480px){.gallery img{height:255px}.logo{width:80px;height:58px}.heroImg{height:280px}.trustGrid{grid-template-columns:1fr;text-align:left}}
 </style>
 </head>
 <body>
-<div class="top">Serviço ao domicílio em Lousada e arredores</div>
+<div class="top">Deslocação gratuita ao domicílio em Lousada, Penafiel, Paredes e Vale do Sousa</div>
 <header><div class="wrap"><nav>
-<a href="#inicio" aria-label="LISIS início"><img class="logo" src="assets/lisis-logo.webp" alt="LISIS"></a>
-<div class="navlinks"><a href="#servicos">Serviços</a><a href="#processo">Como funciona</a><a href="#trabalhos">Trabalhos</a><a href="#opinioes">Opiniões</a><a href="#contactos">Contactos</a></div>
-<a class="btn" href="https://wa.me/351927304055?text=Ola%21%20Quero%20pedir%20um%20orcamento." target="_blank" rel="noopener">Pedir orçamento</a>
+<a href="#inicio" aria-label="LISIS início"><img class="logo" src="assets/lisis-logo.webp" alt="LISIS Limpeza de Estofos"></a>
+<div class="navlinks"><a href="#servicos">Serviços</a><a href="#processo">Como funciona</a><a href="#trabalhos">Antes &amp; Depois</a><a href="#opinioes">Opiniões</a><a href="#contactos">Contactos</a></div>
+<a class="btn" href="https://wa.me/351927304055?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20limpeza%20de%20estofos." target="_blank" rel="noopener">Pedir orçamento</a>
 </nav></div></header>
 <main>
-<section class="hero" id="inicio"><div class="wrap heroGrid"><div><span class="eyebrow">LISIS · Limpeza de estofos</span><h1>Damos uma nova vida aos seus <em>estofos.</em></h1><p class="lead">Limpeza de sofás, colchões, cadeiras, tapetes e interiores automóveis, com a comodidade de um serviço realizado em sua casa.</p><a class="btn" href="https://wa.me/351927304055?text=Ola%21%20Quero%20pedir%20um%20orcamento." target="_blank" rel="noopener">Fale connosco pelo WhatsApp ↗</a></div><img class="heroImg" src="assets/sofa-bege-depois.webp" alt="Sofá bege após o trabalho de limpeza da LISIS"></div></section>
-<section id="servicos"><div class="wrap"><div class="head"><span class="eyebrow">Os nossos serviços</span><h2>Cuidamos dos seus estofos</h2><p>Vamos até si para tratar dos tecidos e superfícies estofadas do dia a dia.</p></div><div class="cards">
-<article class="card"><h3>Sofás</h3><p>Limpeza de sofás, chaise longues e módulos estofados.</p></article>
-<article class="card"><h3>Colchões</h3><p>Higienização de colchões para cuidar do espaço onde descansa.</p></article>
-<article class="card"><h3>Cadeiras e cadeirões</h3><p>Limpeza de assentos e peças estofadas.</p></article>
-<article class="card"><h3>Tapetes e carpetes</h3><p>Cuidados de limpeza para superfícies têxteis.</p></article>
-<article class="card"><h3>Interiores automóveis</h3><p>Limpeza de bancos e outros estofos do automóvel.</p></article>
-<article class="card"><h3>Outros estofos</h3><p>Envie-nos uma fotografia e avaliamos consigo.</p></article>
+<section class="hero" id="inicio"><div class="wrap heroGrid">
+  <div>
+    <span class="eyebrow">LISIS · Limpeza de estofos ao domicílio</span>
+    <h1>Devolvemos a frescura e a higiene aos seus <em>estofos.</em></h1>
+    <p class="lead">Higienização profunda de sofás, colchões, tapetes e interiores automóveis em <strong>Lousada, Penafiel, Paredes e arredores</strong> — sem sair de casa e com cuidado total pelo seu espaço.</p>
+    <div class="heroActions">
+      <a class="btn" href="https://wa.me/351927304055?text=Ol%C3%A1%21%20Vou%20enviar%20uma%20fotografia%20para%20pedir%20or%C3%A7amento." target="_blank" rel="noopener">Enviar foto no WhatsApp ↗</a>
+      <a class="btn btn-outline" href="#trabalhos">Ver antes e depois</a>
+    </div>
+    <p class="heroSub">Resposta rápida · Orçamento gratuito sem compromisso</p>
+  </div>
+  <img class="heroImg" src="assets/sofa-bege-depois.webp" alt="Sofá bege higienizado ao domicílio pela equipa LISIS">
+</div></section>
+
+<div class="trust"><div class="wrap trustGrid">
+  <div class="trustItem"><strong>Deslocação gratuita</strong>Lousada, Penafiel, Paredes e zona</div>
+  <div class="trustItem"><strong>Proteção do seu lar</strong>Calçado protegido e isolamento do chão</div>
+  <div class="trustItem"><strong>Produtos seguros</strong>Sem risco para crianças e animais</div>
+  <div class="trustItem"><strong>Orçamento na hora</strong>Basta enviar foto pelo WhatsApp</div>
+</div></div>
+
+<section id="servicos"><div class="wrap"><div class="head"><span class="eyebrow">Os nossos serviços</span><h2>Higienização completa no conforto da sua casa</h2><p>Eliminamos nódoas, ácaros, pó acumulado e maus odores com equipamento profissional de extração.</p></div><div class="cards">
+<article class="card"><h3>Sofás e Chaise Longues</h3><p>Limpeza profunda de sofás de tecido, módulos, pufes e cadeirões, devolvendo a cor uniforme e a suavidade original.</p></article>
+<article class="card"><h3>Colchões</h3><p>Remoção de ácaros, manchas de suor e odores para garantir um descanso mais saudável e higienizado.</p></article>
+<article class="card"><h3>Cadeiras Estofadas</h3><p>Higienização de cadeiras de sala de jantar, escritório ou poltronas sem precisar de as transportar.</p></article>
+<article class="card"><h3>Tapetes e Carpetes</h3><p>Lavagem profunda ao domicílio com isolamento total do pavimento para proteger a sua casa.</p></article>
+<article class="card"><h3>Interiores Automóveis</h3><p>Limpeza de bancos, tetos e estofos automóveis ao domicílio para deixar o carro com aspeto e cheiro renovados.</p></article>
+<article class="card"><h3>Outros Estofos</h3><p>Tem outra peça estofada? Envie-nos uma fotografia pelo WhatsApp e indicamos a melhor solução.</p></article>
 </div></div></section>
-<section class="process" id="processo"><div class="wrap"><div class="head"><span class="eyebrow">Simples e cómodo</span><h2>Como funciona?</h2><p>Tratamos de tudo no local, com o mínimo de incómodo para si.</p></div><div class="steps">
-<article class="step"><b>01 / CONTACTO</b><h3>Peça o seu orçamento</h3><p>Envie mensagem pelo WhatsApp e, se possível, junte fotografias do artigo.</p></article>
-<article class="step"><b>02 / MARCAÇÃO</b><h3>Combinamos a visita</h3><p>Confirmamos os detalhes e combinamos uma data consigo.</p></article>
-<article class="step"><b>03 / AO DOMICÍLIO</b><h3>Vamos até si</h3><p>Realizamos o serviço no local acordado, em Lousada e arredores.</p></article>
+
+<section class="process" id="processo"><div class="wrap"><div class="head"><span class="eyebrow">Simples e sem complicações</span><h2>Como funciona?</h2><p>Tratamos de tudo no local, com organização e o mínimo de incómodo para si.</p></div><div class="steps">
+<article class="step"><b>01 / ORÇAMENTO RÁPIDO</b><h3>Envie uma foto pelo WhatsApp</h3><p>Mande fotografia da peça e a sua localidade. Damos-lhe o valor exato em poucos minutos.</p></article>
+<article class="step"><b>02 / AGENDAMENTO</b><h3>Escolhemos o melhor horário</h3><p>Combinamos o dia e a hora mais convenientes para si, incluindo fins de semana mediante disponibilidade.</p></article>
+<article class="step"><b>03 / LIMPEZA NO LOCAL</b><h3>Vamos até si no Vale do Sousa</h3><p>Protegemos o espaço à volta e realizamos toda a higienização em Lousada, Penafiel, Paredes e arredores.</p></article>
 </div></div></section>
-<section id="trabalhos"><div class="wrap"><div class="head"><span class="eyebrow">Portefólio real</span><h2>Trabalhos realizados</h2><p>Alguns exemplos de trabalhos da LISIS.</p></div><div class="gallery">
-<figure><img src="assets/sofa-bege-antes.webp" alt="Sofá bege antes da limpeza"><figcaption>Sofá bege · Antes da limpeza</figcaption></figure>
-<figure><img src="assets/sofa-bege-depois.webp" alt="Sofá bege após a limpeza"><figcaption>Sofá bege · Após a limpeza</figcaption></figure>
-<figure><img src="assets/sofa-azul.webp" alt="Sofá azul após trabalho de limpeza"><figcaption>Sofá azul · Trabalho realizado</figcaption></figure>
+
+<section id="trabalhos"><div class="wrap"><div class="head"><span class="eyebrow">Resultados reais</span><h2>Trabalhos realizados</h2><p>Sem filtros: veja a diferença real nos estofos dos nossos clientes.</p></div><div class="gallery">
+<figure><img src="assets/sofa-bege-antes.webp" alt="Sofá bege com nódoas antes da limpeza LISIS"><figcaption><strong>Sofá bege · Antes</strong><span>Nódoas e auréolas acumuladas no tecido</span></figcaption></figure>
+<figure><img src="assets/sofa-bege-depois.webp" alt="Sofá bege limpo e uniforme após o serviço LISIS"><figcaption><strong>Sofá bege · Depois</strong><span>Remoção total das manchas e cor uniforme</span></figcaption></figure>
+<figure><img src="assets/sofa-azul.webp" alt="Sofá azul higienizado pela LISIS"><figcaption><strong>Sofá azul · Higienizado</strong><span>Limpeza profunda sem desbotar o tecido</span></figcaption></figure>
+<!-- Quando carregares a foto do pufe dividido ao meio para assets/pufe-antes-depois.webp, basta remover esta linha e a linha de baixo para aparecer no site:
+<figure><img src="assets/pufe-antes-depois.webp" alt="Pufe bege metade limpo e metade por limpar"><figcaption><strong>Pufe bege · Contraste real</strong><span>Diferença imediata durante a extração</span></figcaption></figure>
+-->
 </div></div></section>
-<section class="opinions" id="opinioes"><div class="wrap"><div class="head"><span class="eyebrow">A experiência dos clientes</span><h2>O que dizem de nós</h2><p>O melhor reconhecimento é a satisfação de quem confia no nosso trabalho.</p></div><div class="reviews">
-<article class="review"><div class="quote">“</div><blockquote>Olá! Cheguei agora a casa e adorei o trabalho! Parece que tenho um sofá novo! Obrigada 😊</blockquote><small>Feedback de cliente</small></article>
-<article class="review"><div class="quote">“</div><blockquote>Trabalho impecável, organizadas, cuidadosas com tudo à volta. O sofá ficou mais limpo, mais macio e mais cheiroso! Obrigada meninas 🤍</blockquote><small>Feedback de cliente</small></article>
-<article class="review"><div class="quote">“</div><blockquote>Caraca o carro ficou incrível, obrigado pelo excelente trabalho ❤️</blockquote><small>Feedback de cliente</small></article>
+
+<section class="opinions" id="opinioes"><div class="wrap"><div class="head"><span class="eyebrow">A confiança de quem já experimentou</span><h2>O que dizem os nossos clientes</h2><p>O cuidado com cada detalhe e com a casa do cliente é o que mais nos distingue.</p></div><div class="reviews">
+<article class="review"><div class="quote">“</div><blockquote>Olá! Cheguei agora a casa e adorei o trabalho! Parece que tenho um sofá novo! Obrigada 😊</blockquote><small>Cliente · Limpeza de Sofá</small></article>
+<article class="review"><div class="quote">“</div><blockquote>Trabalho impecável, organizadas, cuidadosas com tudo à volta. O sofá ficou mais limpo, mais macio e mais cheiroso! Obrigada meninas 🤍</blockquote><small>Cliente · Limpeza de Sofá</small></article>
+<article class="review"><div class="quote">“</div><blockquote>Caraca o carro ficou incrível, obrigado pelo excelente trabalho ❤️</blockquote><small>Cliente · Interior Automóvel</small></article>
 </div></div></section>
-<section><div class="wrap"><div class="cta"><span class="eyebrow" style="color:#f4cbd3">LISIS · Ao domicílio</span><h2>O seu sofá também merece este cuidado.</h2><p>Peça já o seu orçamento. Estamos em Lousada e arredores.</p><a class="btn" href="https://wa.me/351927304055?text=Ola%21%20Quero%20pedir%20um%20orcamento." target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp ↗</a></div></div></section>
-<section id="contactos"><div class="wrap contact"><div><span class="eyebrow">Vamos conversar</span><h2>Peça o seu orçamento</h2><p>Indique o serviço que pretende e a localidade. Pode enviar fotografias diretamente pelo WhatsApp para nos ajudar a avaliar o pedido.</p><p><strong>WhatsApp:</strong> <a href="https://wa.me/351927304055" target="_blank" rel="noopener">+351 927 304 055</a><br><strong>Zona:</strong> Lousada e arredores<br><strong>Modalidade:</strong> Serviço ao domicílio</p></div>
-<form id="quote"><label for="name">O seu nome</label><input id="name" required placeholder="Como se chama?"><label for="service">Serviço pretendido</label><select id="service" required><option value="">Selecione uma opção</option><option>Sofá</option><option>Colchão</option><option>Cadeiras ou cadeirões</option><option>Tapete ou carpete</option><option>Interior automóvel</option><option>Outro estofado</option></select><label for="place">Localidade</label><input id="place" required placeholder="Ex.: Lousada"><label for="details">Mais detalhes (opcional)</label><textarea id="details" placeholder="Conte-nos um pouco sobre o que pretende limpar."></textarea><p class="note">Ao continuar, abre-se uma conversa no WhatsApp. Para enviar fotografias, anexe-as nessa conversa.</p><button class="btn" type="submit" style="width:100%">Enviar pedido pelo WhatsApp ↗</button></form>
+
+<section><div class="wrap"><div class="cta"><span class="eyebrow" style="color:#f4cbd3">LISIS · Lousada, Penafiel e Paredes</span><h2>Quer saber quanto custa limpar o seu sofá?</h2><p>Envie-nos uma foto rápida pelo WhatsApp e receba o seu orçamento gratuito na hora.</p><a class="btn" href="https://wa.me/351927304055?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20o%20pre%C3%A7o%20para%20limpar%20o%20meu%20estofado." target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp ↗</a></div></div></section>
+
+<section id="contactos"><div class="wrap contact"><div><span class="eyebrow">Fale connosco</span><h2>Peça o seu orçamento</h2><p>Atendemos particulares e empresas ao domicílio em <strong>Lousada, Penafiel, Paredes, Paços de Ferreira e arredores</strong>. Envie fotografia da peça pelo WhatsApp para avaliação imediata.</p>
+<ul class="contactList">
+  <li><strong>WhatsApp / Telemóvel:</strong> <a href="https://wa.me/351927304055" target="_blank" rel="noopener">+351 927 304 055</a></li>
+  <li><strong>Instagram:</strong> <a href="https://www.instagram.com/lisis.estofados/" target="_blank" rel="noopener">@lisis.estofados</a></li>
+  <li><strong>E-mail:</strong> <a href="mailto:lisis.estofados@gmail.com">lisis.estofados@gmail.com</a></li>
+  <li><strong>Zona de atuação:</strong> Lousada, Penafiel, Paredes e Vale do Sousa</li>
+</ul>
+</div>
+<form id="quote"><h3>Preparar mensagem de orçamento</h3><label for="name">O seu nome</label><input id="name" required placeholder="Ex.: Ana Silva"><label for="service">O que pretende limpar?</label><select id="service" required><option value="">Selecione uma opção</option><option>Sofá / Chaise Longue</option><option>Colchão</option><option>Cadeiras ou cadeirões</option><option>Tapete ou carpete</option><option>Interior automóvel</option><option>Outro estofado</option></select><label for="place">Concelho / Localidade</label><input id="place" required placeholder="Ex.: Lousada, Penafiel, Paredes..."><label for="details">Mais detalhes (opcional)</label><textarea id="details" placeholder="Ex.: Sofá de 3 lugares com algumas nódoas."></textarea><p class="note">Ao clicar abaixo, abre-se o WhatsApp com a mensagem pronta — depois basta anexar a foto da peça.</p><button class="btn" type="submit" style="width:100%">Continuar para o WhatsApp ↗</button></form>
 </div></section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> LISIS — Limpeza de Estofos</span><span>Lousada e arredores · Serviço ao domicílio</span></div></footer>
-<a class="float" href="https://wa.me/351927304055?text=Ola%21%20Quero%20pedir%20um%20orcamento." target="_blank" rel="noopener">WhatsApp ↗</a>
+<footer><div class="wrap foot"><span>© <span id="year"></span> LISIS — Limpeza de Estofos</span><div class="footLinks"><a href="https://wa.me/351927304055" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/lisis.estofados/" target="_blank" rel="noopener">Instagram</a><a href="mailto:lisis.estofados@gmail.com">lisis.estofados@gmail.com</a></div><span>Lousada · Penafiel · Paredes</span></div></footer>
+<a class="float" href="https://wa.me/351927304055?text=Ol%C3%A1%21%20Quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Contactar LISIS pelo WhatsApp">WhatsApp ↗</a>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('quote').addEventListener('submit',function(e){e.preventDefault();
 var n=document.getElementById('name').value.trim(),s=document.getElementById('service').value,p=document.getElementById('place').value.trim(),d=document.getElementById('details').value.trim();
-var msg='Olá! Chamo-me '+n+' e gostaria de pedir um orçamento à LISIS.\nServiço: '+s+'\nLocalidade: '+p+'\nDetalhes: '+(d||'Não indicado')+'\nVou enviar fotografias em seguida.';
+var msg='Olá LISIS! Chamo-me '+n+' e gostaria de pedir um orçamento.\n• Serviço: '+s+'\n• Localidade: '+p+'\n• Detalhes: '+(d||'Não indicado')+'\nVou enviar fotografias em seguida.';
 window.open('https://wa.me/351927304055?text='+encodeURIComponent(msg),'_blank','noopener');
 });
 </script></body></html>
